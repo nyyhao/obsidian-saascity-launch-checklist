@@ -1,0 +1,12 @@
+.saascity-launch-modal-note {
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+	margin-top: 0;
+	margin-bottom: var(--size-4-3);
+}
+
+.saascity-launch-modal-status {
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+	margin-top: var(--size-4-2);
+}

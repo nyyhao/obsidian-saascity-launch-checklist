@@ -1,0 +1,10 @@
+{
+	"id": "saascity-launch-checklist",
+	"name": "SaaSCity Launch Checklist",
+	"version": "1.0.0",
+	"minAppVersion": "1.4.0",
+	"description": "Generate SaaS launch readiness checklists and audit any URL's public launch metadata, Open Graph tags, and robots.txt.",
+	"author": "SaaSCity",
+	"authorUrl": "https://saascity.io",
+	"isDesktopOnly": false
+}
